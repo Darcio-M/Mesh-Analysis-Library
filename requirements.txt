@@ -1,0 +1,7 @@
+pyvista
+numpy
+pandas
+matplotlib
+plyfile
+seaborn
+vtk
